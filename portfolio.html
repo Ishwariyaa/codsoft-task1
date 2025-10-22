@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    
+    header {
+      background-color: #222;
+      color: #fff;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 24px;
+      color: #4da3ff;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #4da3ff;
+    }
+
+   
+    .hero {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .hero button {
+      background-color: #4da3ff;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .hero button:hover {
+      background-color: #007bff;
+    }
+
+  
+    .about {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 20px;
+      background: #fff;
+    }
+
+    .about img {
+      width: 200px;
+      border-radius: 10px;
+      margin-right: 40px;
+    }
+
+    .about-content {
+      max-width: 600px;
+    }
+
+    .about-content h3 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .about-content p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+  
+    .skills {
+      background: #f8f8f8;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .skills h3 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .skill-list {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .skill {
+      background: #4da3ff;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 5px;
+      font-weight: 500;
+    }
+
+  
+    .projects {
+      padding: 60px 20px;
+      text-align: center;
+      background: #fff;
+    }
+
+    .projects h3 {
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+
+    .project-box {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .project {
+      background: #f0f0f0;
+      padding: 20px;
+      width: 300px;
+      border-radius: 10px;
+    }
+
+    .project img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .project h4 {
+      margin: 10px 0;
+    }
+
+   
+    .resume {
+      background: #f8f8f8;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .resume a {
+      background: #4da3ff;
+      color: white;
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: 500;
+    }
+
+    .resume a:hover {
+      background: #007bff;
+    }
+
+  
+    .contact {
+      text-align: center;
+      padding: 60px 20px;
+      background: #fff;
+    }
+
+    .contact h3 {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    .contact p {
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    footer {
+      background: #111;
+      color: #ccc;
+      text-align: center;
+      padding: 20px 10px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Hi, I'm Ishwariyaa</h2>
+    <p>A passionate Web Developer and Designer</p>
+    <button>Hire Me</button>
+  </section>
+
+  <section id="about" class="about">
+    <img src="your-photo.jpg" alt="Profile Photo" />
+    <div class="about-content">
+      <h3>About Me</h3>
+      <p>
+        I am a dedicated web developer skilled in HTML, CSS, and JavaScript.
+        I create responsive websites and user-friendly interfaces with clean,
+        efficient code. I love learning new technologies and improving my skills.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills" class="skills">
+    <h3>My Skills</h3>
+    <div class="skill-list">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">React</div>
+      <div class="skill">Python</div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h3>My Projects</h3>
+    <div class="project-box">
+      <div class="project">
+        <img src="project1.jpg" alt="Project 1" />
+        <h4>Portfolio Website</h4>
+        <p>My personal website showcasing my skills and work.</p>
+      </div>
+      <div class="project">
+        <img src="project2.jpg" alt="Project 2" />
+        <h4>Health App</h4>
+        <p>An AI-powered health tracker built with HTML and JS.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="resume" class="resume">
+    <h3>Download My Resume</h3><br>
+    <a href="resume.pdf" download>Download Resume</a>
+  </section>
+
+  <section id="contact" class="contact">
+    <h3>Contact Me</h3>
+    <p>Email: yourname@email.com</p>
+    <p>Phone: +91 98765 43210</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Your Name. All rights reserved.</p>
+  </footer>
+</body>
+</html>
